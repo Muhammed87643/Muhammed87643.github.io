@@ -207,9 +207,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const bioMessages = [
     "Hi.",
-    "\"Hello, World!\"",
-    "Biggest skid alive!",
-    "My channel is fire, trust bro"
+    '#include <iostream>
+
+std::cout << "Hello World!" << std::endl',
+    '"I hate chess" -me'
   ];
   let bioText = '';
   let bioIndex = 0;
