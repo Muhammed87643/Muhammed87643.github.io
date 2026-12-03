@@ -207,7 +207,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const bioMessages = [
     "Hi.",
-    "#include <iostream>\n\nint main() {\n\tstd::cout << \"Hello World!\" << std::endl;\n\treturn 0;\n}",
+    `
+#include <iostream>
+
+int main() {
+	std::cout << "Hello World!" << std::endl;
+	return 0;
+}
+`,
     "\"I hate chess\" -me"
   ];
   let bioText = '';
