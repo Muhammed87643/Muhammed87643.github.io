@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 
-  const name = "Muhammed87643";
+  const name = "emo";
   let nameText = '';
   let nameIndex = 0;
   let isNameDeleting = false;
